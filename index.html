@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Masindi Kitara Medical Centre - Quality affordable healthcare in Masindi, Uganda. Outpatient & Inpatient services, laboratory, X-ray, and more.">
+    <title>Masindi Kitara Medical Centre | Healthcare in Masindi, Uganda</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">
+                <div class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <path d="M14 2L8 8L14 14L8 20L14 26" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M14 2L20 8L14 14L20 20L14 26" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">MK Medical</span>
+            </a>
+            <nav class="header__nav" id="nav-menu">
+                <a href="#home" class="nav__link">Home</a>
+                <a href="#about" class="nav__link">About Us</a>
+                <a href="#services" class="nav__link">Services</a>
+                <a href="#facilities" class="nav__link">Facilities</a>
+                <a href="#contact" class="nav__link">Contact</a>
+                <div class="nav__close" id="nav-close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </div>
+            </nav>
+            <div class="header__actions">
+                <button class="btn-search" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </button>
+                <a href="#contact" class="btn-locations">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Locations
+                </a>
+            </div>
+            <div class="header__toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero__card">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                        We Care from our hearts and dedication
+                    </div>
+                    <h1 class="hero__title">
+                        Nurturing Health<br>
+                        Building Trust
+                    </h1>
+                    <p class="hero__description">
+                        Patient-centered care, we specialize in family medicine, pediatrics, and women's health. Serving Masindi community since 2011 with quality, affordable healthcare.
+                    </p>
+                    <a href="#contact" class="btn btn--white">Visit Us Today</a>
+                </div>
+                <div class="hero__image">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&h=700&fit=crop&crop=faces" alt="Doctor with patients" loading="lazy">
+                </div>
+                <div class="hero__grid-bg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="feature-card feature-card--dark">
+                    <div class="feature-card__content">
+                        <p>We care about the elders and outpatients</p>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=400&h=300&fit=crop" alt="Elderly care" loading="lazy">
+                    <div class="feature-card__overlay"></div>
+                </div>
+                <div class="feature-card feature-card--image">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&h=300&fit=crop" alt="Pediatrics" loading="lazy">
+                    <div class="feature-card__overlay"></div>
+                    <div class="feature-card__content">
+                        <h3>Pediatrics</h3>
+                    </div>
+                    <div class="feature-card__arrow">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="7" y1="17" x2="17" y2="7"></line>
+                            <polyline points="7 7 17 7 17 17"></polyline>
+                        </svg>
+                    </div>
+                </div>
+                <div class="feature-card feature-card--review">
+                    <div class="feature-card__header">
+                        <span class="review__label">Read what people says</span>
+                        <div class="feature-card__arrow">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="7" y1="17" x2="17" y2="7"></line>
+                                <polyline points="7 7 17 7 17 17"></polyline>
+                            </svg>
+                        </div>
+                    </div>
+                    <p class="review__text">"This is a very caring clinic that their physicians goes all theway!"</p>
+                    <div class="review__footer">
+                        <div class="review__avatars">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Patient" class="review__avatar">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Patient" class="review__avatar">
+                        </div>
+                        <span class="review__label">Reviews</span>
+                        <svg class="review__quote" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="feature-card feature-card--doctor">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=300&fit=crop&crop=face" alt="Physician" loading="lazy">
+                    <div class="feature-card__overlay"></div>
+                    <div class="feature-card__content">
+                        <p>Physicians that cares about you</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">About Us</span>
+                <h2 class="section__title">Your Trusted Healthcare Partner</h2>
+            </div>
+            <div class="about__content">
+                <div class="about__card about__card--main">
+                    <div class="about__icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To provide quality, affordable healthcare to people in need. Established in 2011 through a partnership with OneWorld Health, we serve a population of over 500,000 in the Masindi district.</p>
+                </div>
+                <div class="about__cards">
+                    <div class="about__card">
+                        <div class="about__number">14+</div>
+                        <p>Years of Service</p>
+                    </div>
+                    <div class="about__card">
+                        <div class="about__number">1800+</div>
+                        <p>Patients Monthly</p>
+                    </div>
+                    <div class="about__card">
+                        <div class="about__number">25</div>
+                        <p>Hospital Beds</p>
+                    </div>
+                    <div class="about__card">
+                        <div class="about__number">500K+</div>
+                        <p>Population Served</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Our Services</span>
+                <h2 class="section__title">Comprehensive Healthcare</h2>
+            </div>
+            <div class="services__grid">
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                    </div>
+                    <h3>Outpatient Care</h3>
+                    <p>General medical consultations, diagnosis, and treatment for a wide range of health conditions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <h3>Inpatient Care</h3>
+                    <p>25-bed facility providing hospitalization and overnight care for extended treatment.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="16"></line>
+                            <line x1="8" y1="12" x2="16" y2="12"></line>
+                        </svg>
+                    </div>
+                    <h3>Laboratory Services</h3>
+                    <p>On-site laboratory for blood tests, diagnostic screenings, and medical analysis.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+                            <line x1="7" y1="2" x2="7" y2="22"></line>
+                            <line x1="17" y1="2" x2="17" y2="22"></line>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <line x1="2" y1="7" x2="7" y2="7"></line>
+                            <line x1="2" y1="17" x2="7" y2="17"></line>
+                            <line x1="17" y1="17" x2="22" y2="17"></line>
+                            <line x1="17" y1="7" x2="22" y2="7"></line>
+                        </svg>
+                    </div>
+                    <h3>X-Ray Services</h3>
+                    <p>Diagnostic imaging for fractures, chest conditions, and internal medical issues.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                            <line x1="12" y1="9" x2="12" y2="13"></line>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <h3>Ambulance Services</h3>
+                    <p>Emergency medical transport for patients requiring urgent transfer.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3>Family Planning</h3>
+                    <p>Comprehensive family planning services including counseling and contraceptives.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                    </div>
+                    <h3>Immunization</h3>
+                    <p>Childhood and adult immunization programs following national guidelines.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                        </svg>
+                    </div>
+                    <h3>Maternity & Delivery</h3>
+                    <p>Safe labor and delivery with skilled healthcare professionals.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Surgical Services</h3>
+                    <p>Full operating room for surgical procedures with qualified surgeons.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="facilities section" id="facilities">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Our Facilities</span>
+                <h2 class="section__title">Modern Healthcare Infrastructure</h2>
+            </div>
+            <div class="facilities__grid">
+                <div class="facility-card">
+                    <div class="facility-card__number">01</div>
+                    <h3>Main Hospital</h3>
+                    <p>Primary facility on Amos Tibanyenda Road with consultation rooms, wards, and offices.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-card__number">02</div>
+                    <h3>Inpatient Wards</h3>
+                    <p>Two wards with 25 beds for patients requiring overnight or extended care.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-card__number">03</div>
+                    <h3>Diagnostic Lab</h3>
+                    <p>Equipped for blood tests, urinalysis, and diagnostic screenings.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-card__number">04</div>
+                    <h3>Operating Room</h3>
+                    <p>Fully equipped OR for surgical procedures with modern equipment.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-card__number">05</div>
+                    <h3>Maternity Unit</h3>
+                    <p>Dedicated labor and delivery suite for safe childbirth experiences.</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-card__number">06</div>
+                    <h3>Pharmacy</h3>
+                    <p>On-site pharmacy with essential medications for immediate access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial section">
+        <div class="container">
+            <div class="testimonial__card">
+                <div class="testimonial__content">
+                    <span class="section__tag">Patient Stories</span>
+                    <h2>What Our Community Says</h2>
+                    <p>"The doctors and nurses at Masindi Kitara truly care about their patients. They provide excellent service and make sure everyone receives the attention they need."</p>
+                    <div class="testimonial__author">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Patient" class="testimonial__avatar">
+                        <div>
+                            <strong>Sarah Nakamya</strong>
+                            <span>Masindi Resident</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial__image">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&h=600&fit=crop" alt="Doctor" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__tag">Contact Us</span>
+                <h2 class="section__title">Get In Touch</h2>
+            </div>
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="contact__card">
+                        <div class="contact__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h4>Location</h4>
+                        <p>Amos Tibanyenda Road<br>Masindi Municipality<br>Masindi District, Uganda</p>
+                    </div>
+                    <div class="contact__card">
+                        <div class="contact__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <h4>Email</h4>
+                        <p>administratormkmc@oneworldhealth.com</p>
+                    </div>
+                    <div class="contact__card">
+                        <div class="contact__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <h4>Phone</h4>
+                        <p>+256 392 899 201</p>
+                    </div>
+                    <div class="contact__card">
+                        <div class="contact__icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h4>Hours</h4>
+                        <p>Mon - Fri: 8:00 AM - 5:00 PM<br>Saturday: 8:00 AM - 1:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact__form-wrapper">
+                    <form class="contact__form" id="contactForm">
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form__group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="Your email" required>
+                            </div>
+                        </div>
+                        <div class="form__row">
+                            <div class="form__group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+                            </div>
+                            <div class="form__group">
+                                <label for="subject">Subject</label>
+                                <select id="subject" name="subject" required>
+                                    <option value="" disabled selected>Select a subject</option>
+                                    <option value="appointment">Appointment</option>
+                                    <option value="services">Services Info</option>
+                                    <option value="emergency">Emergency</option>
+                                    <option value="feedback">Feedback</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form__group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="header__logo">
+                        <div class="logo-icon logo-icon--footer">
+                            <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                                <path d="M14 2L8 8L14 14L8 20L14 26" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M14 2L20 8L14 14L20 20L14 26" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text logo-text--footer">MK Medical</span>
+                    </a>
+                    <p>Quality, affordable healthcare for the people of Masindi since 2011.</p>
+                </div>
+                <div class="footer__links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Outpatient Care</a></li>
+                        <li><a href="#services">Inpatient Care</a></li>
+                        <li><a href="#services">Laboratory</a></li>
+                        <li><a href="#services">X-Ray Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer__links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Amos Tibanyenda Road</li>
+                        <li>Masindi, Uganda</li>
+                        <li>+256 392 899 201</li>
+                        <li>administratormkmc@oneworldhealth.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2026 Masindi Kitara Medical Centre. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
